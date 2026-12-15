@@ -1,6 +1,10 @@
 # Sprint 3a refinement: keep refreshing while the PC is away
 
-Refined 15 December 2026. Status: awaiting Rory's answers. A small sprint, proposed to run before Sprint 3 (answer in place), which stays refined and ready as it is.
+Refined 15 December 2026, updated the same day. Status: awaiting Rory's answers. A small sprint, proposed to run before Sprint 3 (answer in place), which stays refined and ready as it is.
+
+## Update, 15 December 2026
+
+After this was written, the PC refreshes came back. The morning and afternoon tasks now run on weekdays at 08:41 and 13:19 Taipei time, are no longer paused, and both ran on 15 December. The dashboard refreshed at 04:31 UTC that day with Job Scout read from its folder. So the premise of O3a-1 no longer holds for now: the questions below are reworked, and the lean is to park O3a-1 and run O3a-2 on its own. The notes under "What we know" are as found earlier that day.
 
 ## What we know
 
@@ -58,29 +62,29 @@ Refined 15 December 2026. Status: awaiting Rory's answers. A small sprint, propo
 2. The next refresh shows a Brief Challenger card with Sprint 2, building, and its two waiting items in the inbox (by hand: the run's report and the dashboard).
 3. If a run cannot read the private repo, the card says so plainly ("no record" or "not refreshed", with the reason) and the other projects still refresh (CI: O1-1 case 7).
 
-**Unknown.** The cloud refresh reads repos anonymously, so it may not be able to read a private repo. Case 2 shows whether it can. If not, the card says why, and I come back to you with the choice of waiting for the PC or giving the cloud task read access to that one repo.
+**Unknown.** A cloud run reads repos anonymously, so it may not be able to read a private repo; a PC run may be able to. Case 2 shows whether the refresh can. If not, the card says why, and I come back to you with the choice of giving the refresh read access to that one repo or leaving it.
 
 **Boundaries.** Rule 2: its status is its own record, taken as written. Brief Challenger's repo is private: the refresh reads it only where the session has access, and if it cannot, the card says "not refreshed", as for any unreachable source. Nothing from it is copied into this repo.
 
 ## The sprint as a whole
 
-Order: O3a-1, then O3a-2. Under a day. No spike: the cloud path already ran on 9 November. Demo: the first cloud run's report and a screenshot of the dashboard afterwards, as a private demo page.
+Order: O3a-1 (only if Q1 is (b) or (c)), then O3a-2. Under a day. No spike: the cloud path already ran on 9 November. Demo: the first cloud run's report and a screenshot of the dashboard afterwards, as a private demo page.
 
 The scheduled task itself is set up from Rory's main chat once he says go, since that is where his scheduled tasks are made.
 
 ## Questions for Rory
 
-**Q1. When should the cloud refresh run while you are away?**
-- (a) **Recommended:** every day at about 08:30 Taipei time (00:30 UTC), so the page is current when you start your day.
-- (b) The UK times as now: weekdays at about 07:40 and 13:20 UK time (15:40 and 21:20 in Taipei).
-- (c) Only when you ask.
+**Q1. With the PC refreshes running again, do we still need the cloud refresh (O3a-1)?**
+- (a) **Recommended:** park it. Keep this write-up in the backlog in case the PC goes offline again, and run O3a-2 on its own. Nothing to set up.
+- (b) Build it as a fallback for the days the PC tasks do not run: Saturday and Sunday at about 09:00 Taipei time. It must not run near 08:41 or 13:19 on weekdays, or it would overwrite the PC run's Job Scout row with "not refreshed". Even on weekends it marks Job Scout "not refreshed" while the PC is on.
+- (c) Build it to run every day, as first proposed. Not advised now, for the reason in (b).
 
-**Q2. What happens when your PC is back?**
-- (a) **Recommended:** the cloud task ends by itself on 6 March 2027, and the PC refreshes take over; you can end it sooner by saying so.
-- (b) Keep both for good: the page stays fresh on days the PC is off, at the cost of Job Scout sometimes reading "not refreshed" when the PC is on.
+**Q2. If Q1 is (b) or (c): when does the cloud task end?**
+- (a) **Recommended:** it ends by itself on 6 March 2027; you can end it sooner by saying so.
+- (b) Keep it for good.
 
-**Q3. On-change refreshes while you are away?** The on-change task is tied to the PC too.
-- (a) **Recommended:** leave it as it is. Projects are quiet while you are away, a failed start already just says so in one line, and the daily cloud run catches up within a day.
+**Q3. If Q1 is (b) or (c): on-change refreshes?** The on-change task is tied to the PC too, and works again while the PC is on.
+- (a) **Recommended:** leave it as it is.
 - (b) Add a cloud version of the on-change task as well, and change the sprint skills to start it.
 
 **Q4. Add Brief Challenger to the dashboard in this sprint (O3a-2)?**
