@@ -4,7 +4,11 @@ Refined 15 December 2026, updated the same day. Status: awaiting Rory's answers.
 
 ## Update, 15 December 2026
 
-After this was written, the PC refreshes came back. The morning and afternoon tasks now run on weekdays at 08:41 and 13:19 Taipei time, are no longer paused, and both ran on 15 December. The dashboard refreshed at 04:31 UTC that day with Job Scout read from its folder. So the premise of O3a-1 no longer holds for now: the questions below are reworked, and the lean is to park O3a-1 and run O3a-2 on its own. The notes under "What we know" are as found earlier that day.
+After this was written, the PC refreshes came back. The morning and afternoon tasks now run on weekdays at 08:41 and 13:19 Taipei time, are no longer paused, and both ran on 15 December. The dashboard refreshed at 04:31 UTC that day with Job Scout read from its folder. For a day the premise of O3a-1 looked out of date, and the questions below were reworked.
+
+## Update, 18 December 2026
+
+The PC went offline again between the afternoon refresh on 17 December and 07:23 Taipei time on 18 December: the Job Scout tasks at 07:23 and 08:10 were held with the device marked absent. The dashboard refresh tasks are tied to the same PC. So the PC comes and goes, and a cloud refresh is worth having after all. The recommendation in Q1 is back to every day, timed just before the PC run so that the PC run, when it happens, finishes last and wins. The notes under "What we know" are as found on 15 December.
 
 ## What we know
 
@@ -68,22 +72,22 @@ After this was written, the PC refreshes came back. The morning and afternoon ta
 
 ## The sprint as a whole
 
-Order: O3a-1 (only if Q1 is (b) or (c)), then O3a-2. Under a day. No spike: the cloud path already ran on 9 November. Demo: the first cloud run's report and a screenshot of the dashboard afterwards, as a private demo page.
+Order: O3a-1 (unless Q1 is (b)), then O3a-2. Under a day. No spike: the cloud path already ran on 9 November. Demo: the first cloud run's report and a screenshot of the dashboard afterwards, as a private demo page.
 
 The scheduled task itself is set up from Rory's main chat once he says go, since that is where his scheduled tasks are made.
 
 ## Questions for Rory
 
-**Q1. With the PC refreshes running again, do we still need the cloud refresh (O3a-1)?**
-- (a) **Recommended:** park it. Keep this write-up in the backlog in case the PC goes offline again, and run O3a-2 on its own. Nothing to set up.
-- (b) Build it as a fallback for the days the PC tasks do not run: Saturday and Sunday at about 09:00 Taipei time. It must not run near 08:41 or 13:19 on weekdays, or it would overwrite the PC run's Job Scout row with "not refreshed". Even on weekends it marks Job Scout "not refreshed" while the PC is on.
-- (c) Build it to run every day, as first proposed. Not advised now, for the reason in (b).
+**Q1. The PC comes and goes: should the cloud refresh (O3a-1) go ahead?**
+- (a) **Recommended:** build it to run every day at about 08:30 Taipei time (00:30 UTC). On days the PC is on, the PC refresh at 08:41 finishes after it and replaces its rows, so Job Scout stays current; on days the PC is off, the page is still at most a day old.
+- (b) Park it. Keep this write-up in the backlog and run O3a-2 on its own.
+- (c) Build it as a fallback for weekends only, at about 09:00 Taipei time on Saturday and Sunday. This does not cover weekdays when the PC is off, as on 18 December.
 
-**Q2. If Q1 is (b) or (c): when does the cloud task end?**
+**Q2. If Q1 is (a) or (c): when does the cloud task end?**
 - (a) **Recommended:** it ends by itself on 6 March 2027; you can end it sooner by saying so.
 - (b) Keep it for good.
 
-**Q3. If Q1 is (b) or (c): on-change refreshes?** The on-change task is tied to the PC too, and works again while the PC is on.
+**Q3. If Q1 is (a) or (c): on-change refreshes?** The on-change task is tied to the PC too, and works again while the PC is on.
 - (a) **Recommended:** leave it as it is.
 - (b) Add a cloud version of the on-change task as well, and change the sprint skills to start it.
 
