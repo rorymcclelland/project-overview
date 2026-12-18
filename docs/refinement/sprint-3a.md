@@ -8,7 +8,7 @@ After this was written, the PC refreshes came back. The morning and afternoon ta
 
 ## Update, 18 December 2026
 
-The PC went offline again between the afternoon refresh on 17 December and 07:23 Taipei time on 18 December: the Job Scout tasks at 07:23 and 08:10 were held with the device marked absent. The dashboard refresh tasks are tied to the same PC. So the PC comes and goes, and a cloud refresh is worth having after all. The recommendation in Q1 is back to every day, timed just before the PC run so that the PC run, when it happens, finishes last and wins. The notes under "What we know" are as found on 15 December.
+The PC went offline again between the afternoon refresh on 17 December and 07:23 Taipei time on 18 December: the Job Scout tasks at 07:23 and 08:10 were held with the device marked absent. The dashboard refresh tasks are tied to the same PC. The PC was back by 08:41 the same morning: the dashboard refresh then ran on it as usual, with Job Scout read from its folder, and the held Job Scout tasks caught up at about 09:01. Every dashboard refresh since 15 December has run on the PC. So the absence cost the dashboard nothing, and the recommendation in Q1 is to park the cloud refresh until an absence lasts long enough to matter. Building it daily stays the option to take if you want the cover anyway. The notes under "What we know" are as found on 15 December.
 
 ## What we know
 
@@ -79,8 +79,8 @@ The scheduled task itself is set up from Rory's main chat once he says go, since
 ## Questions for Rory
 
 **Q1. The PC comes and goes: should the cloud refresh (O3a-1) go ahead?**
-- (a) **Recommended:** build it to run every day at about 08:30 Taipei time (00:30 UTC). On days the PC is on, the PC refresh at 08:41 finishes after it and replaces its rows, so Job Scout stays current; on days the PC is off, the page is still at most a day old.
-- (b) Park it. Keep this write-up in the backlog and run O3a-2 on its own.
+- (a) Build it to run every day at about 08:30 Taipei time (00:30 UTC). On days the PC is on, the PC refresh at 08:41 finishes after it and replaces its rows, so Job Scout stays current; on days the PC is off, the page is still at most a day old.
+- (b) **Recommended:** park it. Keep this write-up in the backlog, ready if the PC goes away for days, and run O3a-2 on its own.
 - (c) Build it as a fallback for weekends only, at about 09:00 Taipei time on Saturday and Sunday. This does not cover weekdays when the PC is off, as on 18 December.
 
 **Q2. If Q1 is (a) or (c): when does the cloud task end?**
